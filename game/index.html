@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Asep — Berkebun Santai, Panen Raya</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <header id="topbar">
+    <div id="title-block">
+      <h1>🌱 Kebun Asep</h1>
+      <p id="subtitle">Tanam, siram, pupuk, panen — sebelum musim berakhir!</p>
+    </div>
+    <div id="coin-block">
+      <div class="stat-label">Koin</div>
+      <div id="coins" class="stat-value">🪙 30</div>
+    </div>
+    <div id="day-block">
+      <div class="stat-label">Hari</div>
+      <div id="day" class="stat-value">Hari 1 / 28</div>
+      <div id="week" class="stat-sub">Minggu 1 · Bonus: Kangkung ×2</div>
+    </div>
+    <div id="goal-block">
+      <div class="stat-label">Target Musim</div>
+      <div id="goal" class="stat-value goal-value">🎯 Kangkung 0/5 · Target 1200 🪙</div>
+    </div>
+    <button id="end-day" type="button" title="Akhiri hari (N)">🌙 Akhiri Hari (N)</button>
+    <button id="mute" type="button" title="Suara (M)">🔊</button>
+  </header>
+  <main>
+    <canvas id="garden" width="1280" height="840" tabindex="0"
+      aria-label="Kebun Asep: klik bedengan untuk menanam, menyiram, memupuk, atau memanen"></canvas>
+  </main>
+  <footer id="helpbar">
+    <span><b>1–7</b> pilih benih</span><span><b>W</b> kendi air (12/hari)</span><span><b>H</b> panen</span>
+    <span><b>C</b> pupuk</span><span><b>X</b> cangkul (layu / hama)</span><span><b>N</b> akhiri hari</span>
+    <span><b>M</b> suara</span><span id="hint">Pilih benih, lalu klik bedengan kosong.</span>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
